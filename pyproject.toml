@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "riemanntheta"
+version = "0.1.0"
+description = "Fast pointwise evaluation of the Riemann theta function"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "numpy>=1.20",
+    "scipy>=1.7",
+]
+
+[project.optional-dependencies]
+accelerated = ["numba>=0.55"]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
